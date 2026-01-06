@@ -1,6 +1,7 @@
 from flask import request, jsonify
-from app import app, db
+from app import db
 from app.models import Hero, Power, HeroPower
+from flask import current_app as app
 
 
 @app.route('/heroes')
