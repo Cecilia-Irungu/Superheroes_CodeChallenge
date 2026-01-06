@@ -1,6 +1,6 @@
 from flask import request, jsonify
-from config import app, db
-from models import Hero, Power, HeroPower
+from app import app, db
+from app.models import Hero, Power, HeroPower
 
 
 @app.route('/heroes')
@@ -47,7 +47,6 @@ def create_hero_power():
             hero_id=data['hero_id'],
             power_id=data['power_id']
         )
-
         db.session.add(hero_power)
         db.session.commit()
 
