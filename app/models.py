@@ -1,5 +1,5 @@
+from app import db
 from sqlalchemy_serializer import SerializerMixin
-from config import db
 
 
 class Hero(db.Model, SerializerMixin):
