@@ -100,7 +100,7 @@ A Postman collection is included to test all API endpoints.
 5. Run the requests to verify the API functionality
 
 ## Author
-Cecilia Njoki Irungu.
+Cecilia Irungu Njoki
 
 ## License
 This project is for educational purposes only.
