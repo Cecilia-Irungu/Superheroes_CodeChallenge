@@ -1,8 +1,7 @@
-from config import db, app
-from models import Hero, Power, HeroPower
+from app import app, db
+from app.models import Hero, Power, HeroPower
 
 with app.app_context():
-
     Hero.query.delete()
     Power.query.delete()
     HeroPower.query.delete()
