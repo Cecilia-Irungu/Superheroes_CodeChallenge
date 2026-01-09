@@ -23,13 +23,13 @@ pipenv install
 pipenv shell
 
 ### 3. Create the Database
-python db_create.py
+python -m app.db_create
 
 ### 4. Seed the Database
-python seed.py
+python -m app.seed
 
 ### 5. Start the Server
-python app.py
+python -m flask --app app.app run
 
 The server will run on:
 http://127.0.0.1:5000
